@@ -462,33 +462,6 @@
       "verified": true
     },
     {
-      "id": "c25",
-      "storeId": "airbnb",
-      "categoryId": "travel",
-      "type": "deal",
-      "badge": "20% OFF",
-      "value": 20,
-      "title": "20% off your first stay as a new guest",
-      "verifiedHoursAgo": 11,
-      "expires": "2026-11-30",
-      "uses": 3980,
-      "rating": 4.2,
-      "addedDaysAgo": 6,
-      "terms": [
-        "New Airbnb accounts only",
-        "Max discount $150",
-        "Excludes long-term stays"
-      ],
-      "regions": [
-        "GLOBAL"
-      ],
-      "canonicalPath": "/coupon/c25",
-      "canonicalUrl": "https://nipcoupon.vercel.app/coupon/c25",
-      "categoryPath": "/category/travel",
-      "source": "local",
-      "verified": true
-    },
-    {
       "id": "c26",
       "storeId": "zara",
       "categoryId": "fashion",
