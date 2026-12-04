@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-03T23:52:35.293Z",
+  "updated": "2026-12-04T13:01:18.454Z",
   "entries": {
     "home": {
-      "hash": "c593370cf7f247cf",
-      "lastmod": "2026-11-30"
+      "hash": "3bbafefedd0c637f",
+      "lastmod": "2026-12-04"
     },
     "category:tech": {
       "hash": "2debcc7b96088935",
@@ -18,8 +18,8 @@
       "lastmod": "2026-11-30"
     },
     "category:gaming": {
-      "hash": "a8032c09c0b127ba",
-      "lastmod": "2026-10-25"
+      "hash": "cb5543c4fcd80895",
+      "lastmod": "2026-12-04"
     },
     "category:software": {
       "hash": "fe2befa53bc406f3",
@@ -85,10 +85,6 @@
       "hash": "9785c16584346545",
       "lastmod": "2026-09-02"
     },
-    "store:steam": {
-      "hash": "eb33e66244fc639f",
-      "lastmod": "2026-09-02"
-    },
     "store:playstation": {
       "hash": "43d6980dc0a1c72d",
       "lastmod": "2026-09-02"
@@ -132,10 +128,6 @@
     "coupon:c5": {
       "hash": "16306cff758c1bf4",
       "lastmod": "2026-08-07"
-    },
-    "coupon:c6": {
-      "hash": "cd227dbcea8a2fea",
-      "lastmod": "2026-08-08"
     },
     "coupon:c7": {
       "hash": "d4949ad95526ef19",
