@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-04T13:01:18.454Z",
+  "updated": "2026-12-05T06:08:03.793Z",
   "entries": {
     "home": {
-      "hash": "3bbafefedd0c637f",
-      "lastmod": "2026-12-04"
+      "hash": "cb089eee8b7bca05",
+      "lastmod": "2026-12-05"
     },
     "category:tech": {
       "hash": "2debcc7b96088935",
       "lastmod": "2026-11-15"
     },
     "category:fashion": {
-      "hash": "baa558082dbbf33c",
-      "lastmod": "2026-10-14"
+      "hash": "2d3a24fff22cd2c9",
+      "lastmod": "2026-12-05"
     },
     "category:travel": {
       "hash": "18afe9109ceb557d",
@@ -55,10 +55,6 @@
     },
     "store:hm": {
       "hash": "bc236c0cf0782722",
-      "lastmod": "2026-09-02"
-    },
-    "store:zara": {
-      "hash": "3b1a7f4c66a854ee",
       "lastmod": "2026-09-02"
     },
     "store:ounass": {
@@ -172,10 +168,6 @@
     "coupon:c23": {
       "hash": "ffa955b714869b92",
       "lastmod": "2026-08-25"
-    },
-    "coupon:c26": {
-      "hash": "1cc8702a601e5fea",
-      "lastmod": "2026-08-28"
     },
     "coupon:c27": {
       "hash": "3473e14d2caf198d",
