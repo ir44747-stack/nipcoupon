@@ -116,34 +116,6 @@
       "verified": true
     },
     {
-      "id": "c6",
-      "storeId": "steam",
-      "categoryId": "gaming",
-      "type": "deal",
-      "badge": "75% OFF",
-      "value": 75,
-      "title": "Summer sale: up to 75% off 6,000+ titles",
-      "verifiedHoursAgo": 1,
-      "expires": "2026-12-04",
-      "uses": 21400,
-      "rating": 4.9,
-      "addedDaysAgo": 25,
-      "hot": true,
-      "terms": [
-        "Sale ends at 10am PT on the end date",
-        "Regional pricing may vary",
-        "No code required — discount auto-applies"
-      ],
-      "regions": [
-        "GLOBAL"
-      ],
-      "canonicalPath": "/coupon/c6",
-      "canonicalUrl": "https://nipcoupon.vercel.app/coupon/c6",
-      "categoryPath": "/category/gaming",
-      "source": "local",
-      "verified": true
-    },
-    {
       "id": "c7",
       "storeId": "noon",
       "categoryId": "tech",
