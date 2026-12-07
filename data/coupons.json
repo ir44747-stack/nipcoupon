@@ -434,33 +434,6 @@
       "verified": true
     },
     {
-      "id": "c26",
-      "storeId": "zara",
-      "categoryId": "fashion",
-      "type": "deal",
-      "badge": "50% OFF",
-      "value": 50,
-      "title": "Mid-season sale: up to 50% off selected lines",
-      "verifiedHoursAgo": 4,
-      "expires": "2026-12-05",
-      "uses": 6040,
-      "rating": 4.1,
-      "addedDaysAgo": 5,
-      "terms": [
-        "In-app early access at midnight",
-        "Final markdowns are non-returnable",
-        "Stock varies by store"
-      ],
-      "regions": [
-        "GLOBAL"
-      ],
-      "canonicalPath": "/coupon/c26",
-      "canonicalUrl": "https://nipcoupon.vercel.app/coupon/c26",
-      "categoryPath": "/category/fashion",
-      "source": "local",
-      "verified": true
-    },
-    {
       "id": "c27",
       "storeId": "logitech",
       "categoryId": "tech",
