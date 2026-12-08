@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-07T06:22:06.919Z",
+  "updated": "2026-12-08T09:55:05.350Z",
   "entries": {
     "home": {
-      "hash": "b2e4be7133b591ca",
-      "lastmod": "2026-12-07"
+      "hash": "a099ddb9a079ecb8",
+      "lastmod": "2026-12-08"
     },
     "category:tech": {
       "hash": "2debcc7b96088935",
       "lastmod": "2026-11-15"
     },
     "category:fashion": {
-      "hash": "c0ddabdf7e45bd96",
-      "lastmod": "2026-12-07"
+      "hash": "379ef5eb9f99b4e2",
+      "lastmod": "2026-12-08"
     },
     "category:travel": {
       "hash": "18afe9109ceb557d",
@@ -47,10 +47,6 @@
     },
     "store:nike": {
       "hash": "0d654ba57ffb3526",
-      "lastmod": "2026-09-02"
-    },
-    "store:adidas": {
-      "hash": "80da0767cc78c55e",
       "lastmod": "2026-09-02"
     },
     "store:ounass": {
@@ -132,10 +128,6 @@
     "coupon:c10": {
       "hash": "a603667b39a333e9",
       "lastmod": "2026-08-12"
-    },
-    "coupon:c11": {
-      "hash": "b30ffc6dbf2a4e77",
-      "lastmod": "2026-08-13"
     },
     "coupon:c12": {
       "hash": "86b8bbbb1b1292b7",
