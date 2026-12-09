@@ -379,33 +379,6 @@
       "verified": true
     },
     {
-      "id": "c20",
-      "storeId": "hm",
-      "categoryId": "fashion",
-      "type": "deal",
-      "badge": "3 FOR 2",
-      "value": 33,
-      "title": "Buy 2 get 1 free across all basics",
-      "verifiedHoursAgo": 10,
-      "expires": "2026-12-07",
-      "uses": 7180,
-      "rating": 4.2,
-      "addedDaysAgo": 11,
-      "terms": [
-        "Cheapest item free",
-        "In-store and online",
-        "Excludes H&M Home"
-      ],
-      "regions": [
-        "GLOBAL"
-      ],
-      "canonicalPath": "/coupon/c20",
-      "canonicalUrl": "https://nipcoupon.vercel.app/coupon/c20",
-      "categoryPath": "/category/fashion",
-      "source": "local",
-      "verified": true
-    },
-    {
       "id": "c23",
       "storeId": "xbox",
       "categoryId": "gaming",
