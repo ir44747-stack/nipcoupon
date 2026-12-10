@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-09T09:47:37.760Z",
+  "updated": "2026-12-10T13:06:46.110Z",
   "entries": {
     "home": {
-      "hash": "a099ddb9a079ecb8",
-      "lastmod": "2026-12-08"
+      "hash": "236bde942e405c66",
+      "lastmod": "2026-12-10"
     },
     "category:tech": {
       "hash": "2debcc7b96088935",
       "lastmod": "2026-11-15"
     },
     "category:fashion": {
-      "hash": "379ef5eb9f99b4e2",
-      "lastmod": "2026-12-08"
+      "hash": "cdc637098026046e",
+      "lastmod": "2026-12-10"
     },
     "category:travel": {
       "hash": "18afe9109ceb557d",
@@ -35,10 +35,6 @@
     },
     "store:noon": {
       "hash": "e8f61baebd09dd27",
-      "lastmod": "2026-09-02"
-    },
-    "store:namshi": {
-      "hash": "0a1b0650ee97f35b",
       "lastmod": "2026-09-02"
     },
     "store:shein": {
@@ -136,10 +132,6 @@
     "coupon:c13": {
       "hash": "93cbf7818ab9db34",
       "lastmod": "2026-08-15"
-    },
-    "coupon:c15": {
-      "hash": "3bf468a55d258a28",
-      "lastmod": "2026-08-17"
     },
     "coupon:c16": {
       "hash": "ee588b46eea0c487",

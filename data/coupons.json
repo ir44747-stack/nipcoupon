@@ -202,35 +202,6 @@
       "verified": true
     },
     {
-      "id": "c11",
-      "storeId": "adidas",
-      "categoryId": "fashion",
-      "type": "code",
-      "badge": "40% OFF",
-      "value": 40,
-      "title": "Extra 40% off outlet — app-exclusive drop",
-      "verifiedHoursAgo": 7,
-      "expires": "2026-12-08",
-      "uses": 8250,
-      "rating": 4.6,
-      "addedDaysAgo": 20,
-      "code": "ADIDAS40",
-      "hot": true,
-      "terms": [
-        "adiClub membership required",
-        "Outlet items only",
-        "Redeem in the Adidas app"
-      ],
-      "regions": [
-        "GLOBAL"
-      ],
-      "canonicalPath": "/coupon/c11",
-      "canonicalUrl": "https://nipcoupon.vercel.app/coupon/c11",
-      "categoryPath": "/category/fashion",
-      "source": "local",
-      "verified": true
-    },
-    {
       "id": "c12",
       "storeId": "playstation",
       "categoryId": "gaming",
