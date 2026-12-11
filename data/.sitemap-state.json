@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-10T13:06:46.110Z",
+  "updated": "2026-12-11T13:47:00.839Z",
   "entries": {
     "home": {
-      "hash": "236bde942e405c66",
-      "lastmod": "2026-12-10"
+      "hash": "13d069116f6899be",
+      "lastmod": "2026-12-11"
     },
     "category:tech": {
-      "hash": "2debcc7b96088935",
-      "lastmod": "2026-11-15"
+      "hash": "59ca18affbf5f002",
+      "lastmod": "2026-12-11"
     },
     "category:fashion": {
       "hash": "cdc637098026046e",
@@ -31,10 +31,6 @@
     },
     "store:aliexpress": {
       "hash": "c003e03f28d7f832",
-      "lastmod": "2026-09-02"
-    },
-    "store:noon": {
-      "hash": "e8f61baebd09dd27",
       "lastmod": "2026-09-02"
     },
     "store:shein": {
@@ -112,10 +108,6 @@
     "coupon:c5": {
       "hash": "16306cff758c1bf4",
       "lastmod": "2026-08-07"
-    },
-    "coupon:c7": {
-      "hash": "d4949ad95526ef19",
-      "lastmod": "2026-08-09"
     },
     "coupon:c8": {
       "hash": "8bd267bf35aae215",
