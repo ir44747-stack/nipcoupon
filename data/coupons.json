@@ -260,39 +260,6 @@
       "verified": true
     },
     {
-      "id": "c15",
-      "storeId": "namshi",
-      "categoryId": "fashion",
-      "type": "code",
-      "badge": "15% OFF",
-      "value": 15,
-      "title": "Extra 15% off on top of the 60% sale edit",
-      "verifiedHoursAgo": 4,
-      "expires": "2026-12-10",
-      "uses": 3380,
-      "rating": 4.4,
-      "addedDaysAgo": 16,
-      "code": "NAMSHI15",
-      "terms": [
-        "Stacks with sale prices",
-        "No minimum spend in GCC",
-        "Excludes premium international brands"
-      ],
-      "regions": [
-        "AE",
-        "SA",
-        "QA",
-        "KW",
-        "BH",
-        "OM"
-      ],
-      "canonicalPath": "/coupon/c15",
-      "canonicalUrl": "https://nipcoupon.vercel.app/coupon/c15",
-      "categoryPath": "/category/fashion",
-      "source": "local",
-      "verified": true
-    },
-    {
       "id": "c16",
       "storeId": "dell",
       "categoryId": "tech",
