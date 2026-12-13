@@ -116,36 +116,6 @@
       "verified": true
     },
     {
-      "id": "c7",
-      "storeId": "noon",
-      "categoryId": "tech",
-      "type": "code",
-      "badge": "20% OFF",
-      "value": 20,
-      "title": "Extra 20% off electronics (min. spend 300)",
-      "verifiedHoursAgo": 5,
-      "expires": "2026-12-11",
-      "uses": 5620,
-      "rating": 4.6,
-      "addedDaysAgo": 24,
-      "code": "NOON20",
-      "terms": [
-        "Applies to Noon Express items",
-        "Minimum basket 300 in local currency",
-        "Excludes Noon Food and digital vouchers"
-      ],
-      "regions": [
-        "SA",
-        "AE",
-        "EG"
-      ],
-      "canonicalPath": "/coupon/c7",
-      "canonicalUrl": "https://nipcoupon.vercel.app/coupon/c7",
-      "categoryPath": "/category/tech",
-      "source": "local",
-      "verified": true
-    },
-    {
       "id": "c8",
       "storeId": "shein",
       "categoryId": "fashion",
