@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-13T11:47:06.279Z",
+  "updated": "2026-12-14T12:33:50.117Z",
   "entries": {
     "home": {
-      "hash": "13d069116f6899be",
-      "lastmod": "2026-12-11"
+      "hash": "e062f6c8ff1cfd34",
+      "lastmod": "2026-12-14"
     },
     "category:tech": {
-      "hash": "59ca18affbf5f002",
-      "lastmod": "2026-12-11"
+      "hash": "7bcffd2dc6b87313",
+      "lastmod": "2026-12-14"
     },
     "category:fashion": {
       "hash": "cdc637098026046e",
@@ -24,10 +24,6 @@
     "category:software": {
       "hash": "fe2befa53bc406f3",
       "lastmod": "2026-10-30"
-    },
-    "store:amazon": {
-      "hash": "f88484f3af26f850",
-      "lastmod": "2026-09-02"
     },
     "store:aliexpress": {
       "hash": "c003e03f28d7f832",
@@ -92,10 +88,6 @@
     "store:talabat": {
       "hash": "c819786047e8792a",
       "lastmod": "2026-09-02"
-    },
-    "coupon:c1": {
-      "hash": "4ea4d96c50c34811",
-      "lastmod": "2026-08-03"
     },
     "coupon:c2": {
       "hash": "8adae96afe39f2b1",
