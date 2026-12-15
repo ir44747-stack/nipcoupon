@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-14T12:33:50.117Z",
+  "updated": "2026-12-15T18:25:39.863Z",
   "entries": {
     "home": {
-      "hash": "e062f6c8ff1cfd34",
-      "lastmod": "2026-12-14"
+      "hash": "49e1ba03a7f38c44",
+      "lastmod": "2026-12-15"
     },
     "category:tech": {
       "hash": "7bcffd2dc6b87313",
@@ -14,8 +14,8 @@
       "lastmod": "2026-12-10"
     },
     "category:travel": {
-      "hash": "18afe9109ceb557d",
-      "lastmod": "2026-11-30"
+      "hash": "a79cde229f6cb15e",
+      "lastmod": "2026-12-15"
     },
     "category:gaming": {
       "hash": "cb5543c4fcd80895",
@@ -55,10 +55,6 @@
     },
     "store:qatar-airways": {
       "hash": "9fb2ff36171eb0e4",
-      "lastmod": "2026-09-02"
-    },
-    "store:careem": {
-      "hash": "9785c16584346545",
       "lastmod": "2026-09-02"
     },
     "store:playstation": {
@@ -132,10 +128,6 @@
     "coupon:c27": {
       "hash": "3473e14d2caf198d",
       "lastmod": "2026-08-29"
-    },
-    "coupon:c32": {
-      "hash": "a070bf2da9d4753d",
-      "lastmod": "2026-08-04"
     },
     "coupon:c33": {
       "hash": "f0223d65e009186b",
