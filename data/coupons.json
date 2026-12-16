@@ -1,35 +1,6 @@
 {
   "coupons": [
     {
-      "id": "c1",
-      "storeId": "amazon",
-      "categoryId": "tech",
-      "type": "code",
-      "badge": "30% OFF",
-      "value": 30,
-      "title": "Up to 30% off Amazon devices & accessories",
-      "verifiedHoursAgo": 1,
-      "expires": "2026-12-14",
-      "uses": 4820,
-      "rating": 4.8,
-      "addedDaysAgo": 30,
-      "code": "SNIPE30",
-      "hot": true,
-      "terms": [
-        "Applies to selected Amazon-branded devices",
-        "Max discount QAR 400 per order",
-        "Not valid on renewals or gift cards"
-      ],
-      "regions": [
-        "GLOBAL"
-      ],
-      "canonicalPath": "/coupon/c1",
-      "canonicalUrl": "https://nipcoupon.vercel.app/coupon/c1",
-      "categoryPath": "/category/tech",
-      "source": "local",
-      "verified": true
-    },
-    {
       "id": "c2",
       "storeId": "nike",
       "categoryId": "fashion",
