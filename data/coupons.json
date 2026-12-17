@@ -314,40 +314,6 @@
       "verified": true
     },
     {
-      "id": "c32",
-      "storeId": "careem",
-      "categoryId": "travel",
-      "type": "code",
-      "badge": "50% OFF",
-      "value": 50,
-      "title": "50% off your first 5 rides this month",
-      "verifiedHoursAgo": 2,
-      "expires": "2026-12-15",
-      "uses": 5890,
-      "rating": 4.6,
-      "addedDaysAgo": 29,
-      "code": "RIDE50",
-      "hot": true,
-      "terms": [
-        "New Careem users in GCC",
-        "Max discount QAR 15 per ride",
-        "Excludes Careem Bike and Food"
-      ],
-      "regions": [
-        "AE",
-        "SA",
-        "QA",
-        "KW",
-        "JO",
-        "EG"
-      ],
-      "canonicalPath": "/coupon/c32",
-      "canonicalUrl": "https://nipcoupon.vercel.app/coupon/c32",
-      "categoryPath": "/category/travel",
-      "source": "local",
-      "verified": true
-    },
-    {
       "id": "c33",
       "storeId": "instant-gaming",
       "categoryId": "gaming",
