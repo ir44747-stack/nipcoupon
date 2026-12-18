@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-17T04:43:58.243Z",
+  "updated": "2026-12-18T04:00:00.813Z",
   "entries": {
     "home": {
-      "hash": "34eeaa75ed2b514e",
-      "lastmod": "2026-12-17"
+      "hash": "60c97d0a665a6d77",
+      "lastmod": "2026-12-18"
     },
     "category:tech": {
       "hash": "7bcffd2dc6b87313",
@@ -18,8 +18,8 @@
       "lastmod": "2026-12-17"
     },
     "category:gaming": {
-      "hash": "cb5543c4fcd80895",
-      "lastmod": "2026-12-04"
+      "hash": "7128d90cc8f12d7a",
+      "lastmod": "2026-12-18"
     },
     "category:software": {
       "hash": "fe2befa53bc406f3",
@@ -59,10 +59,6 @@
     },
     "store:xbox": {
       "hash": "2f1e0d69f851a999",
-      "lastmod": "2026-09-02"
-    },
-    "store:razer": {
-      "hash": "425bd05b972ae22d",
       "lastmod": "2026-09-02"
     },
     "store:instant-gaming": {
@@ -108,10 +104,6 @@
     "coupon:c16": {
       "hash": "ee588b46eea0c487",
       "lastmod": "2026-08-18"
-    },
-    "coupon:c18": {
-      "hash": "364d7b71a396c67a",
-      "lastmod": "2026-08-20"
     },
     "coupon:c23": {
       "hash": "ffa955b714869b92",
