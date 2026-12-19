@@ -171,36 +171,6 @@
       "verified": true
     },
     {
-      "id": "c13",
-      "storeId": "qatar-airways",
-      "categoryId": "travel",
-      "type": "code",
-      "badge": "20% OFF",
-      "value": 20,
-      "title": "Up to 20% off international fares from Doha",
-      "verifiedHoursAgo": 2,
-      "expires": "2026-12-17",
-      "uses": 2870,
-      "rating": 4.7,
-      "addedDaysAgo": 18,
-      "code": "QATAR20",
-      "hot": true,
-      "terms": [
-        "Select routes and travel windows",
-        "Privilege Club member login needed",
-        "Seats subject to availability"
-      ],
-      "regions": [
-        "QA",
-        "GLOBAL"
-      ],
-      "canonicalPath": "/coupon/c13",
-      "canonicalUrl": "https://nipcoupon.vercel.app/coupon/c13",
-      "categoryPath": "/category/travel",
-      "source": "local",
-      "verified": true
-    },
-    {
       "id": "c16",
       "storeId": "dell",
       "categoryId": "tech",
