@@ -200,34 +200,6 @@
       "verified": true
     },
     {
-      "id": "c18",
-      "storeId": "razer",
-      "categoryId": "gaming",
-      "type": "code",
-      "badge": "30% OFF",
-      "value": 30,
-      "title": "30% off peripherals for Razer ID members",
-      "verifiedHoursAgo": 5,
-      "expires": "2026-12-18",
-      "uses": 2760,
-      "rating": 4.6,
-      "addedDaysAgo": 13,
-      "code": "RAZER30",
-      "terms": [
-        "Razer ID login required",
-        "Excludes new-release items",
-        "One code per household"
-      ],
-      "regions": [
-        "GLOBAL"
-      ],
-      "canonicalPath": "/coupon/c18",
-      "canonicalUrl": "https://nipcoupon.vercel.app/coupon/c18",
-      "categoryPath": "/category/gaming",
-      "source": "local",
-      "verified": true
-    },
-    {
       "id": "c23",
       "storeId": "xbox",
       "categoryId": "gaming",
