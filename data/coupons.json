@@ -1,35 +1,6 @@
 {
   "coupons": [
     {
-      "id": "c2",
-      "storeId": "nike",
-      "categoryId": "fashion",
-      "type": "code",
-      "badge": "30% OFF",
-      "value": 30,
-      "title": "30% off members: sneakers & training gear",
-      "verifiedHoursAgo": 2,
-      "expires": "2026-12-19",
-      "uses": 9310,
-      "rating": 4.9,
-      "addedDaysAgo": 29,
-      "code": "NIKE30",
-      "hot": true,
-      "terms": [
-        "Free Nike Membership required",
-        "Excludes SNKRS launches and gift cards",
-        "One redemption per member"
-      ],
-      "regions": [
-        "GLOBAL"
-      ],
-      "canonicalPath": "/coupon/c2",
-      "canonicalUrl": "https://nipcoupon.vercel.app/coupon/c2",
-      "categoryPath": "/category/fashion",
-      "source": "local",
-      "verified": true
-    },
-    {
       "id": "c3",
       "storeId": "aliexpress",
       "categoryId": "tech",
