@@ -282,39 +282,6 @@
       "verified": true
     },
     {
-      "id": "c35",
-      "storeId": "ounass",
-      "categoryId": "fashion",
-      "type": "code",
-      "badge": "10% OFF",
-      "value": 10,
-      "title": "Extra 10% off luxury & designer edits",
-      "verifiedHoursAgo": 9,
-      "expires": "2026-12-20",
-      "uses": 1240,
-      "rating": 4.5,
-      "addedDaysAgo": 26,
-      "code": "OUNASS10",
-      "terms": [
-        "Applies to full-price items",
-        "Excludes beauty and watches",
-        "Same-day delivery in Doha"
-      ],
-      "regions": [
-        "AE",
-        "SA",
-        "QA",
-        "KW",
-        "BH",
-        "OM"
-      ],
-      "canonicalPath": "/coupon/c35",
-      "canonicalUrl": "https://nipcoupon.vercel.app/coupon/c35",
-      "categoryPath": "/category/fashion",
-      "source": "local",
-      "verified": true
-    },
-    {
       "id": "c36",
       "storeId": "talabat",
       "categoryId": "travel",
