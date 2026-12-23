@@ -86,34 +86,6 @@
       "verified": true
     },
     {
-      "id": "c10",
-      "storeId": "samsung",
-      "categoryId": "tech",
-      "type": "code",
-      "badge": "25% OFF",
-      "value": 25,
-      "title": "25% off Galaxy S25 series + free Buds FE",
-      "verifiedHoursAgo": 3,
-      "expires": "2026-12-21",
-      "uses": 3910,
-      "rating": 4.7,
-      "addedDaysAgo": 21,
-      "code": "GALAXY25",
-      "terms": [
-        "Trade-in bonus not included",
-        "Gift while stocks last",
-        "Select regional stores only"
-      ],
-      "regions": [
-        "GLOBAL"
-      ],
-      "canonicalPath": "/coupon/c10",
-      "canonicalUrl": "https://nipcoupon.vercel.app/coupon/c10",
-      "categoryPath": "/category/tech",
-      "source": "local",
-      "verified": true
-    },
-    {
       "id": "c12",
       "storeId": "playstation",
       "categoryId": "gaming",

@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-22T05:39:10.242Z",
+  "updated": "2026-12-23T04:52:34.135Z",
   "entries": {
     "home": {
-      "hash": "4a1667b47fe54527",
-      "lastmod": "2026-12-21"
+      "hash": "4bdd99b2520d098b",
+      "lastmod": "2026-12-23"
     },
     "category:tech": {
-      "hash": "5597c965484b1c63",
-      "lastmod": "2026-12-21"
+      "hash": "8362c187283e0920",
+      "lastmod": "2026-12-23"
     },
     "category:fashion": {
       "hash": "6af4cd42198d86e0",
@@ -35,10 +35,6 @@
     },
     "store:dell": {
       "hash": "6e52dbfda69f607f",
-      "lastmod": "2026-09-02"
-    },
-    "store:logitech": {
-      "hash": "358fdecb2f80d74f",
       "lastmod": "2026-09-02"
     },
     "store:playstation": {
@@ -88,10 +84,6 @@
     "coupon:c23": {
       "hash": "ffa955b714869b92",
       "lastmod": "2026-08-25"
-    },
-    "coupon:c27": {
-      "hash": "3473e14d2caf198d",
-      "lastmod": "2026-08-29"
     },
     "coupon:c33": {
       "hash": "f0223d65e009186b",
