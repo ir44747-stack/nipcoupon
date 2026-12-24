@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-23T04:52:34.135Z",
+  "updated": "2026-12-24T04:57:17.459Z",
   "entries": {
     "home": {
-      "hash": "4bdd99b2520d098b",
-      "lastmod": "2026-12-23"
+      "hash": "1df65d2854017c46",
+      "lastmod": "2026-12-24"
     },
     "category:tech": {
       "hash": "8362c187283e0920",
@@ -22,8 +22,8 @@
       "lastmod": "2026-12-18"
     },
     "category:software": {
-      "hash": "fe2befa53bc406f3",
-      "lastmod": "2026-10-30"
+      "hash": "379a5278f9e8369e",
+      "lastmod": "2026-12-24"
     },
     "store:aliexpress": {
       "hash": "c003e03f28d7f832",
@@ -49,10 +49,6 @@
       "hash": "109cde2a3dca0347",
       "lastmod": "2026-09-02"
     },
-    "store:adobe": {
-      "hash": "17363021fe946526",
-      "lastmod": "2026-09-02"
-    },
     "store:notion": {
       "hash": "9928dd11a19f6daf",
       "lastmod": "2026-09-02"
@@ -64,10 +60,6 @@
     "coupon:c3": {
       "hash": "96a91314ab5bc328",
       "lastmod": "2026-08-05"
-    },
-    "coupon:c5": {
-      "hash": "16306cff758c1bf4",
-      "lastmod": "2026-08-07"
     },
     "coupon:c8": {
       "hash": "8bd267bf35aae215",
