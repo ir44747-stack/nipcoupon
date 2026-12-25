@@ -171,34 +171,6 @@
       "verified": true
     },
     {
-      "id": "c27",
-      "storeId": "logitech",
-      "categoryId": "tech",
-      "type": "code",
-      "badge": "25% OFF",
-      "value": 25,
-      "title": "25% off MX Master series & mechanical keyboards",
-      "verifiedHoursAgo": 5,
-      "expires": "2026-12-23",
-      "uses": 2210,
-      "rating": 4.6,
-      "addedDaysAgo": 4,
-      "code": "LOGITECH25",
-      "terms": [
-        "Excludes limited-edition colours",
-        "Max 3 items per order",
-        "Free shipping over $49"
-      ],
-      "regions": [
-        "GLOBAL"
-      ],
-      "canonicalPath": "/coupon/c27",
-      "canonicalUrl": "https://nipcoupon.vercel.app/coupon/c27",
-      "categoryPath": "/category/tech",
-      "source": "local",
-      "verified": true
-    },
-    {
       "id": "c33",
       "storeId": "instant-gaming",
       "categoryId": "gaming",
