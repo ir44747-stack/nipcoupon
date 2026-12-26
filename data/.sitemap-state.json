@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-25T04:44:00.969Z",
+  "updated": "2026-12-26T04:41:21.490Z",
   "entries": {
     "home": {
-      "hash": "366dbfeae7c3fe18",
-      "lastmod": "2026-12-25"
+      "hash": "a757f89c657b9b7b",
+      "lastmod": "2026-12-26"
     },
     "category:tech": {
       "hash": "ac353c5dfbb4ffd4",
@@ -12,10 +12,6 @@
     "category:fashion": {
       "hash": "6af4cd42198d86e0",
       "lastmod": "2026-12-20"
-    },
-    "category:travel": {
-      "hash": "48b2b44b77be9abb",
-      "lastmod": "2026-12-17"
     },
     "category:gaming": {
       "hash": "7128d90cc8f12d7a",
@@ -49,10 +45,6 @@
       "hash": "9928dd11a19f6daf",
       "lastmod": "2026-09-02"
     },
-    "store:talabat": {
-      "hash": "c819786047e8792a",
-      "lastmod": "2026-09-02"
-    },
     "coupon:c3": {
       "hash": "96a91314ab5bc328",
       "lastmod": "2026-08-05"
@@ -76,10 +68,6 @@
     "coupon:c34": {
       "hash": "2da2d9f1a06acfaa",
       "lastmod": "2026-08-06"
-    },
-    "coupon:c36": {
-      "hash": "1e1689c471a199c2",
-      "lastmod": "2026-08-08"
     }
   }
 }

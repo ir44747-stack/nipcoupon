@@ -29,35 +29,6 @@
       "verified": true
     },
     {
-      "id": "c5",
-      "storeId": "adobe",
-      "categoryId": "software",
-      "type": "code",
-      "badge": "40% OFF",
-      "value": 40,
-      "title": "40% off Creative Cloud All Apps — first year",
-      "verifiedHoursAgo": 6,
-      "expires": "2026-12-24",
-      "uses": 3180,
-      "rating": 4.4,
-      "addedDaysAgo": 26,
-      "code": "ADOBE40",
-      "hot": true,
-      "terms": [
-        "New subscribers only",
-        "Billed monthly, cancel anytime",
-        "Discount applies to first 12 months"
-      ],
-      "regions": [
-        "GLOBAL"
-      ],
-      "canonicalPath": "/coupon/c5",
-      "canonicalUrl": "https://nipcoupon.vercel.app/coupon/c5",
-      "categoryPath": "/category/software",
-      "source": "local",
-      "verified": true
-    },
-    {
       "id": "c8",
       "storeId": "shein",
       "categoryId": "fashion",
